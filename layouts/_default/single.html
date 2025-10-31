@@ -1,4 +1,12 @@
 {{ define "main" }}
     <h2>{{ .Title }}</h2>
-    {{ .Content }}
-{{ end }}
+    <section id="single_content">
+        <article>
+        {{ .Content }}
+        </article>
+        <section id="single_fotos">
+        <img src="{{ relURL "images/curry_3.jpg" }}" alt="logo" height="300px">
+        <img src="{{ relURL "images/curry_4.jpg" }}" alt="logo" height="300px">
+    </section>
+    </section>
+    {{ end }}
