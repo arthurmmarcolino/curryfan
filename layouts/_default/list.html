@@ -1,8 +1,11 @@
 {{ define "main" }}
 <h2>{{ .Title }}</h2>
+<section id="list_titulos">
 <ul>
     {{ range .Pages }}
         <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
     {{ end }}
 </ul>
+<img src="{{ relURL "images/curry_6.jpg" }}" alt="logo" height="350px">
+</section>
 {{ end }}

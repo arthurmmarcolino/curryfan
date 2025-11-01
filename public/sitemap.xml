@@ -5,16 +5,22 @@
     <loc>http://localhost:1313/curryfan/</loc>
     <lastmod>2021-09-18T23:28:40-03:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/curryfan/tutorials/flask/</loc>
+    <loc>http://localhost:1313/curryfan/titulos/2015/</loc>
     <lastmod>2021-09-18T23:28:40-03:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/curryfan/tutorials/</loc>
+    <loc>http://localhost:1313/curryfan/titulos/2017/</loc>
     <lastmod>2021-09-18T23:28:40-03:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/curryfan/tutorials/django/</loc>
+    <loc>http://localhost:1313/curryfan/titulos/2018/</loc>
+    <lastmod>2021-09-18T23:28:40-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/curryfan/titulos/</loc>
+    <lastmod>2021-09-18T23:28:40-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/curryfan/titulos/2022/</loc>
     <lastmod>2021-09-18T23:27:57-03:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/curryfan/about/</loc>
+    <loc>http://localhost:1313/curryfan/carreira/</loc>
     <lastmod>2021-09-18T16:59:34-03:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/curryfan/categories/</loc>
